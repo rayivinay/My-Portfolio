@@ -1,0 +1,286 @@
+{
+  "personal": {
+    "name": "Rayi Veera Venkata Satya Durga Vinay",
+    "nickname": "Data Science Specialist \ud83d\udcca | Turning Raw Data into Predictive Insights \ud83d\udca1",
+    "title": "Data Science Specialist \ud83d\udcca",
+    "bio": "I'm a B.Tech Computer Science student at LPU with a data-first mindset. While writing clean code is essential, my true passion lies in uncovering the stories hidden within complex datasets. I focus on building intelligent models, automating data pipelines, and ensuring that every visualization drives a meaningful decision. Specializing in Machine Learning, Statistical Analysis, and Generative AI solutions.\n\n### My Journey\nMy path in technology didn't start with just syntax; it started with a fascination for patterns. I quickly realized that while code runs applications, data runs the world. I transitioned from core programming into the Data Science ecosystem, driven by the challenge of making sense of 'big data'.\n\nI spend my time exploring Python libraries like Pandas and Scikit-Learn, figuring out how to architect reliable predictive systems. My philosophy is simple: extract the truth from data, automate the discovery process, and let the insights lead the way.\n\n### My Approach (The Data Architect Mindset)\nI believe in a 'data-first, model-later' philosophy. Before training any algorithm, I zoom out and focus on data integrity and exploratory analysis. My goal is to connect the right analytical tools\u2014whether it's SQL databases, Excel dashboards, or Generative AI tools\u2014to build solutions that are accurate, interpretable, and impactful.\n\nI don't just want to build models that pass a validation test; I focus on end-to-end data products that solve real-world problems. It's about integrating the right pieces of the data puzzle to drive efficiency and innovation.",
+    "email": "rayivinay6@gmail.com",
+    "phone": "+91-8328055082",
+    "github": "https://github.com/rayivinay",
+    "linkedin": "https://linkedin.com/in/vinayrayi/",
+    "resume": "/Rayi_Vinay_Resume.pdf",
+    "baseRegion": "LPU, Punjab, India",
+    "quickFacts": [
+      {
+        "label": "Base Camp",
+        "value": "LPU, Punjab (Originally from Tadepalligudem, AP)"
+      },
+      {
+        "label": "Mission",
+        "value": "B.Tech CSE (3rd Year) & mastering the 24-hour hackathon grind."
+      },
+      {
+        "label": "Superpower",
+        "value": "Transforming messy spreadsheets into interactive Power BI dashboards and predictive ML models."
+      },
+      {
+        "label": "Fuel",
+        "value": "Problem-solving, innovation, and a constant stream of curiosity."
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "1",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Lovely Professional University (Punjab, India)",
+      "duration": "Aug 2023 - Present",
+      "metricLabel": "CGPA",
+      "metricValue": "6.03"
+    },
+    {
+      "id": "2",
+      "degree": "Intermediate (MPC)",
+      "institution": "Aditya Junior College (Tadepalligudem, AP)",
+      "duration": "Jun 2021 - Mar 2023",
+      "metricLabel": "Percentage",
+      "metricValue": "85.3%"
+    },
+    {
+      "id": "3",
+      "degree": "Matriculation",
+      "institution": "Aditya E.M School (Tadepalligudem, AP)",
+      "duration": "Mar 2020 - Apr 2021",
+      "metricLabel": "Points",
+      "metricValue": "9.9"
+    }
+  ],
+  "skills": {
+    "languages": [
+      {
+        "name": "C",
+        "icon": "devicon-c-plain"
+      },
+      {
+        "name": "C++",
+        "icon": "devicon-cplusplus-plain"
+      },
+      {
+        "name": "Java",
+        "icon": "devicon-java-plain"
+      },
+      {
+        "name": "Python",
+        "icon": "devicon-python-plain"
+      }
+    ],
+    "webTechnologies": [
+      {
+        "name": "HTML",
+        "icon": "devicon-html5-plain"
+      },
+      {
+        "name": "CSS",
+        "icon": "devicon-css3-plain"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Excel",
+        "icon": "https://img.icons8.com/color/256/ms-excel.png"
+      },
+      {
+        "name": "Power BI",
+        "icon": "https://img.icons8.com/color/256/power-bi.png"
+      },
+      {
+        "name": "MySQL",
+        "icon": "devicon-mysql-plain colored"
+      },
+      {
+        "name": "Git",
+        "icon": "devicon-git-plain colored"
+      },
+      {
+        "name": "Jupyter Notebook",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg"
+      }
+    ],
+    "pythonLibraries": [
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "Scikit-Learn"
+    ]
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Expense Tracker",
+      "date": "2025",
+      "tags": [
+        "Python",
+        "Data Management",
+        "Analytics"
+      ],
+      "accent": true,
+      "description": "A financial data tracking tool developed to log, manage, and analyze daily expenses, providing clear insights into spending habits.",
+      "githubLink": "https://github.com/rayivinay/expence_tracker",
+      "modalContent": "Built an Expense Tracker application focusing on accurate logging and categorization of financial data. Features include dynamic data entry, automated sum calculations, and detailed analytical views. The project demonstrates strong Python fundamentals and data organization techniques, serving as a robust foundation for larger data management systems."
+    },
+    {
+      "id": "p2",
+      "title": "PowerBI Project INT374",
+      "date": "2025",
+      "tags": [
+        "Power BI",
+        "Data Visualization",
+        "Dashboards"
+      ],
+      "accent": false,
+      "description": "An interactive PowerBI dashboard developed for INT374 coursework, highlighting key data insights through advanced visualization techniques.",
+      "githubLink": "https://github.com/rayivinay/powerbi_project_int374",
+      "modalContent": "Created a comprehensive PowerBI dashboard as part of the INT374 syllabus. Cleaned and modeled the raw datasets before importing them into PowerBI. Applied complex DAX queries to generate calculated columns and measures. Designed an intuitive report interface featuring drill-downs, slicers, and trend analysis charts to effectively communicate business intelligence metrics."
+    },
+    {
+      "id": "p3",
+      "title": "BookMyShow Movie Tickets Sales & Trends Dashboard",
+      "date": "Feb 2025 \u2013 Apr 2025",
+      "tags": [
+        "Excel",
+        "Pivot Tables",
+        "Data Visualization",
+        "KPIs"
+      ],
+      "accent": true,
+      "description": "An Excel-based dashboard analyzing movie booking data to highlight top movies, genre trends, show timings, and ticket price patterns.",
+      "githubLink": "https://github.com/rayivinay/BookMyShow_Movie_Tickets_Sales_and_Trends_Dashboard",
+      "modalContent": "Built an Excel-based dashboard that analyzes BookMyShow movie booking data, focusing on top movies, genres, theatres, show timings, and ticket price patterns. Cleaned raw booking data, applied Excel formulas, built Pivot Tables, and created interactive charts, slicers, and KPIs to visualize booking trends and user preferences. Delivered a clear dashboard that highlights popular movies, genre trends, peak show timings, theatre performance, and pricing insights, helping in quick decision-making and better understanding of audience behavior."
+    },
+    {
+      "id": "p4",
+      "title": "Public Opinion Tracker (AI Chatbot)",
+      "date": "Feb 2025 \u2013 Apr 2025",
+      "tags": [
+        "Full-Stack",
+        "AI Integration",
+        "APIs"
+      ],
+      "accent": false,
+      "description": "A full stack AI chatbot platform that combines a responsive web interface with a scalable backend for processing real-time AI responses.",
+      "githubLink": "https://github.com/rayivinay/Public_Opinion_Tracker",
+      "modalContent": "Developed a full stack AI chatbot platform with the goal of combining a responsive web interface and a scalable backend capable of processing real-time AI responses. Led end-to-end development, including building backend APIs, integrating AI models, designing chatbot logic, and creating a clean frontend. Implemented real-time message handling, optimized data flow, and delivered a fully functional system that supports real-time interaction and efficient data processing."
+    }
+  ],
+  "experience": [
+    {
+      "role": "C++ with Data Structures and Algorithms",
+      "organization": "CSE PATHSHALA",
+      "duration": "Jun 2025 - Jul 2025",
+      "link": "https://drive.google.com/file/d/110RWl_lhHDXdE-BqTDAnXGAoERfcL2y9/",
+      "description": "Completed an intensive training program focused on core DSA concepts and object-oriented principles using C++. Practiced implementing arrays, linked lists, stacks, queues, and trees through real-world problems. Gained hands-on experience in algorithmic problem-solving and time-complexity optimization."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Build Generative AI Apps and Solutions with No-Code Tools",
+      "issuer": "Infosys Springboard",
+      "date": "Aug 2025",
+      "link": "https://drive.google.com/file/d/1kfzmJJq_a5Qd9itraHynRSJuTu8yTHxY/",
+      "image": "/assets/images/Build Generative AI Apps and Solutions with No-Code Tools.png",
+      "modalContent": "Comprehensive training in building and deploying generative AI solutions using accessible no-code tools."
+    },
+    {
+      "title": "Master Generative AI & Generative AI tools (ChatGPT & more)",
+      "issuer": "Infosys Springboard",
+      "date": "Aug 2025",
+      "link": "https://drive.google.com/file/d/1UK0W5z0P5uCoNZq2wEy83SHmFmeYqDWM/",
+      "image": "/assets/images/Master Generative AI & Generative AI tools (ChatGPT & more).png",
+      "modalContent": "Deep dive into the architecture and usage of modern Generative AI algorithms and practical applications."
+    },
+    {
+      "title": "Computational Theory: Language Principle & Finite Automata Theory",
+      "issuer": "University of Colorado",
+      "date": "Aug 2025",
+      "link": "https://drive.google.com/file/d/1vjt_fYiQAAsZ6mexnGs1MdWZro8k6UHe/",
+      "image": "/assets/images/Computational Theory Language Principle & Finite Automata Theory.png",
+      "modalContent": "Comprehensive study of Computational Theory: Language Principle & Finite Automata Theory."
+    },
+    {
+      "title": "ChatGPT-4 Prompt Engineering: ChatGPT, Generative AI & LLM",
+      "issuer": "Udemy",
+      "date": "Aug 2025",
+      "link": "https://drive.google.com/file/d/1iyzlQ9wVB66aymZp_lznOEpsMzILoe_N/",
+      "image": "/assets/images/ChatGPT-4 Prompt Engineering ChatGPT, Generative AI & LLM.png",
+      "modalContent": "Practical course on prompt engineering, maximizing language model queries, and integrating AI efficiency."
+    },
+    {
+      "title": "Digital Systems: From Logic Gates to Processors",
+      "issuer": "Infosys Springboard",
+      "date": "Dec 2024",
+      "link": "https://drive.google.com/file/d/19XZlCap9E9tJnSUYa5DcruUzipTkZx_e/",
+      "image": "/assets/images/Digital Systems From Logic Gates to Processors.png",
+      "modalContent": "Comprehensive training in Digital Systems: From Logic Gates to Processors."
+    },
+    {
+      "title": "TCP/IP and Advanced Topics",
+      "issuer": "University of Colorado",
+      "date": "Nov 2024",
+      "link": "https://drive.google.com/file/d/1pBroIiiBvTRff-yhACvaMhdwFLkxrJ1F/",
+      "image": "/assets/images/TCPIP and Advanced Topics.png",
+      "modalContent": "Advanced topics in TCP/IP configuration, troubleshooting, and network protocol suites."
+    },
+    {
+      "title": "Packet Switching Networks and Algorithms",
+      "issuer": "University of Colorado",
+      "date": "Nov 2024",
+      "link": "https://drive.google.com/file/d/11-yabXwMrAGA8_KxpSP1N163MjPt7uc3/",
+      "image": "/assets/images/Packet Switching Networks and Algorithms.png",
+      "modalContent": "Comprehensive study of packet switching mechanics, routing formulas, and data transmission methods over WANs."
+    },
+    {
+      "title": "Peer-to-Peer Protocols and Local Area Networks",
+      "issuer": "University of Colorado",
+      "date": "Nov 2024",
+      "link": "https://drive.google.com/file/d/1U4J5AwR2H3711ioydktFfbLjvvVPtpW8/",
+      "image": "/assets/images/Peer-to-Peer Protocols and Local Area Networks.png",
+      "modalContent": "Explored localized network configurations, direct peer connections, and rapid LAN deployments."
+    },
+    {
+      "title": "Introduction to Hardware and Operating Systems",
+      "issuer": "University of Colorado",
+      "date": "Sep 2024",
+      "link": "https://drive.google.com/file/d/1FzwmUKnxxpfEVqYM7RxbQAVAfTHBKuzR/",
+      "image": "/assets/images/Introduction to Hardware and Operating Systems.png",
+      "modalContent": "Core curriculum covering the fundamental rules and architectures of inter-device communication."
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Code-A-Hunt 24 Hour Hackathon",
+      "date": "Mar 2024",
+      "link": "https://drive.google.com/file/d/1KX1lJ09GtDe3a5LKYI8_J4m-udPFmbab/",
+      "description": "Participated in a 24-hour hackathon organized by Coding Blocks LPU.",
+      "modalContent": "Gained hands-on experience in teamwork, rapid problem-solving, and efficient prototyping under strict time constraints at LPU."
+    },
+    {
+      "title": "LeetCode Problem Solver",
+      "date": "2025",
+      "link": "https://leetcode.com/u/Rayivinay06/",
+      "description": "Solved 100+ algorithmic and data structure problems in Leetcode.",
+      "modalContent": "Sharpened quantitative and logical reasoning by actively solving 100+ coding challenges on LeetCode, primarily focusing on arrays, linked lists, dynamic programming, and graphs."
+    },
+    {
+      "title": "PowerBI Project Workshop",
+      "date": "2025",
+      "link": "/assets/images/PowerBi Workshop.png",
+      "description": "Completed intensive PowerBI project during an advanced workshop.",
+      "modalContent": "Engaged in an immersive PowerBI workshop, successfully delivering an end-to-end data reporting dashboard emphasizing business KPIs and data storytelling."
+    }
+  ],
+  "hackathons": {
+    "summary": "Actively participating in high-intensity coding competitions to gain hands-on experience in teamwork, rapid prototyping, and solving real-world problems.",
+    "events": []
+  }
+}
