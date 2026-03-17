@@ -20,6 +20,7 @@ const Modal = ({ isOpen, onClose, title, subtitle, description, tags, image, git
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.9, y: 20 }}
           transition={{ duration: 0.3 }}
+          className="modal-inner"
           style={{
             background: 'var(--bg-card)', border: '1px solid var(--border-color)',
             borderRadius: '20px', maxWidth: '800px', width: '100%', maxHeight: '90vh',

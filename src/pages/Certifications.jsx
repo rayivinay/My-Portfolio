@@ -56,7 +56,7 @@ const Certifications = () => {
         </p>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '2.5rem' }}>
+      <div className="grid-certs" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '2.5rem' }}>
         {enhancedCerts.map((cert, index) => (
           <motion.div
             key={index}

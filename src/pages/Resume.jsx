@@ -147,7 +147,7 @@ const Resume = () => {
             {activeTab === 'Skills Summary' && (
               <motion.div key="Skills" initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} transition={{ duration: 0.3 }}>
                 <h3 style={{ fontSize: '1.75rem', color: 'var(--text-primary)', marginBottom: '2rem' }}>Professional Skills</h3>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
+                <div className="grid-resume" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
                   
                   <motion.div whileHover={{ y: -5, scale: 1.01 }} transition={{ duration: 0.2 }} className="card" style={{ padding: '1.5rem', background: 'var(--bg-card)' }}>
                     <h4 style={{ color: 'var(--text-primary)', marginBottom: '1rem', fontSize: '1.1rem' }}>Programming Languages</h4>

@@ -17,6 +17,7 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
+            className="hero-avatar"
             style={{ 
               width: '200px', height: '200px', borderRadius: '50%', overflow: 'hidden', 
               border: '4px solid var(--primary)', boxShadow: '0 0 20px rgba(110, 86, 207, 0.4)'
